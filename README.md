@@ -90,25 +90,59 @@ app/src/main/
 2. Ejecutar `./gradlew assembleDebug` o pulsar ▶ en una emulador/dispositivo.
 3. Empezar en **Revistas** → tocar una revista → una edición → un artículo.
 
-## Capturas
+## Capturas de evidencia
 
-**Pantalla 1 · Revistas** (`journals.php`) y **Pantalla 2 · Ediciones** (`issues.php?j_id=…`):
+Todas las imágenes se capturaron en la emulador API 37 con **datos reales** del servicio
+`https://revistas.uteq.edu.ec/ws/`.
 
-| Revistas | Ediciones |
-|---|---|
-| ![Revistas](docs/capturas/01_revistas.png) | ![Ediciones](docs/capturas/02_ediciones.png) |
+### 1. Pantalla de inicio · Revistas (`GET journals.php`)
 
-**Pantalla 3 · Artículos** (`pubs.php?i_id=…`) con PDF/HTML y resumen al tocar la tarjeta:
+![Pantalla de revistas: 3 revistas con portada, sigla, nombre y descripción](docs/capturas/01_revistas.png)
 
-| Artículos | Resumen (AlertDialog) |
-|---|---|
-| ![Artículos](docs/capturas/03_articulos.png) | ![Resumen](docs/capturas/05_resumen.png) |
+*Estado: «3 revistas · Tocar para actualizar» — tarjetas con portada cargada por Glide.*
 
-**NavigationView** (cabecera institucional + menú) y **visor HTML** (WebView):
+### 2. Ediciones · Volúmenes y números (`GET issues.php?j_id=…`)
 
-| Cajón lateral | HtmlActivity |
-|---|---|
-| ![NavigationView](docs/capturas/04_navigationview.png) | ![HTML](docs/capturas/06_html.png) |
+![Pantalla de ediciones: 20 ediciones con volumen, número, año, fecha y DOI](docs/capturas/02_ediciones.png)
+
+*Estado: «20 ediciones · Tocar para actualizar» — el `journal_id` se pasó desde la tarjeta pulsada.*
+
+### 3. Artículos científicos (`GET pubs.php?i_id=…`)
+
+![Pantalla de artículos: sección, título, autores, fecha, DOI y botones PDF/HTML](docs/capturas/03_articulos.png)
+
+*Estado: «11 artículos · Tocar para actualizar» — autores concatenados desde el arreglo `authors`.*
+
+### 4. Navegación lateral · NavigationView
+
+![Cajón lateral con cabecera "Revistas Científicas · Universidad Técnica Estatal de Quevedo" y opciones Revistas, Sitio web UTEQ y Acerca de](docs/capturas/04_navigationview.png)
+
+*Botón hamburguesa en el encabezado: cabecera institucional + menú en las tres pantallas.*
+
+### 5. Resumen del artículo · AlertDialog al tocar la tarjeta
+
+![Diálogo con el título y el resumen completo del artículo científico](docs/capturas/05_resumen.png)
+
+*Resumen (abstract) completo del artículo, cargado desde el campo `abstract`.*
+
+### 6. Visor HTML · `HtmlActivity` (WebView)
+
+![WebView mostrando la página HTML real del artículo de la revista UTEQ](docs/capturas/06_html.png)
+
+*Galerada HTML cargada desde `UrlViewGalley`, sin JavaScript y sin salir del dominio UTEQ.*
+
+### 7. Menú "Acerca de" · NavigationView
+
+![Diálogo Acerca de con la descripción de la aplicación](docs/capturas/07_acerca_de.png)
+
+*Opción `Acerca de` del cajón lateral.*
+
+### Verificación adicional (no fotografiada)
+
+- **Descarga PDF:** probada en la emulador → `DownloadManager` guardó
+  `articulo_1796694725516.pdf` (3.1 MB) en
+  `/sdcard/Android/data/ec.edu.uteq.revistas/files/Download/`.
+- **Compilación:** `gradlew assembleDebug` → `BUILD SUCCESSFUL`.
 
 
 ## Tema
