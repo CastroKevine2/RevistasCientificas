@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Revistas UTEQ</string>
+
+    <!-- Cajón lateral (NavigationView) -->
+    <string name="menu_abrir">Abrir menú</string>
+    <string name="nav_revistas">Revistas</string>
+    <string name="nav_sitio">Sitio web UTEQ</string>
+    <string name="nav_acerca">Acerca de</string>
+    <string name="cabecera_titulo">Revistas Científicas</string>
+    <string name="cabecera_subtitulo">Universidad Técnica Estatal de Quevedo</string>
+    <string name="acerca_titulo">Revistas Científicas UTEQ</string>
+    <string name="acerca_mensaje">Aplicación académica que consulta los servicios REST de revistas, ediciones y artículos científicos de la Universidad Técnica Estatal de Quevedo.\n\nVolley · Glide · RecyclerView</string>
+</resources>

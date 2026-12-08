@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- INTERNET permite consultar los tres servicios REST -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="Revistas UTEQ"
+        android:theme="@style/Theme.RevistasUTEQ"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:supportsRtl="true">
+
+        <!-- Visor HTML de las galeradas -->
+        <activity
+            android:name=".HtmlActivity"
+            android:exported="false" />
+
+        <!-- Artículos de una edición -->
+        <activity
+            android:name=".PubsActivity"
+            android:exported="false" />
+
+        <!-- Ediciones de una revista -->
+        <activity
+            android:name=".IssuesActivity"
+            android:exported="false" />
+
+        <!-- RevistasActivity es la única pantalla launcher -->
+        <activity
+            android:name=".RevistasActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

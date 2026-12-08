@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de la aplicación: libro abierto sobre fondo verde UTEQ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF17623B"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,32C36.6,29.8 43.4,28.8 50,29.2C54,29.4 58,30.2 62,31.6C66,30.2 70,29.4 74,29.2C80.6,28.8 87.4,29.8 94,32L94,76C87.4,73.8 80.6,72.8 74,73.2C70,73.4 66,74.2 62,75.6C58,74.2 54,73.4 50,73.2C43.4,72.8 36.6,73.8 30,76L30,32ZM50,36.5L36,38.6V69.4L50,67.3L50,36.5ZM62,67.3L62,36.5L76,38.6L76,69.4L62,67.3Z" />
+</vector>
